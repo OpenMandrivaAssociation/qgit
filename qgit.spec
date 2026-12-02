@@ -2,11 +2,11 @@
 Summary: A git GUI viewer
 Name: qgit
 Version: 2.13
-Release: 1
+Release: 2
 Source0: https://github.com/tibirna/qgit/archive/refs/tags/qgit-%{version}.tar.gz
 License: GPL
 Group: Development/Other
-Url: https://sourceforge.net/projects/qgit
+Url: https://sourceforge.net/projects/qgit/
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 BuildRequires: cmake(Qt6)
 BuildRequires: cmake(Qt6Core)
